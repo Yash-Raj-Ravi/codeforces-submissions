@@ -6,13 +6,13 @@
 
 | Total Problems | Topics |
 |---|---|
-| 26 | 14 |
+| 27 | 14 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [Uncategorized](#uncategorized) (11)
+- [Uncategorized](#uncategorized) (12)
 - [binary search](#binary-search) (1)
 - [bitmasks](#bitmasks) (1)
 - [brute force](#brute-force) (1)
@@ -41,6 +41,7 @@
 | 2269A | [SauSaGe Bank](https://codeforces.com/contest/2269/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/Yash-Raj-Ravi/codeforces-submissions/blob/HEAD/2269/A%20-%20SauSaGe%20Bank/solution.cpp) |
 | 2269C | [K Is Important](https://codeforces.com/contest/2269/problem/C) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/Yash-Raj-Ravi/codeforces-submissions/blob/HEAD/2269/C%20-%20K%20Is%20Important/solution.cpp) |
 | 2277A | [Subset Selecting](https://codeforces.com/contest/2277/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/Yash-Raj-Ravi/codeforces-submissions/blob/HEAD/2277/A%20-%20Subset%20Selecting/solution.cpp) |
+| 2301A | [Deletion Game](https://codeforces.com/contest/2301/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/Yash-Raj-Ravi/codeforces-submissions/blob/HEAD/2301/A%20-%20Deletion%20Game/solution.cpp) |
 | 2305A | [Quiet-Hour Alarm](https://codeforces.com/contest/2305/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/Yash-Raj-Ravi/codeforces-submissions/blob/HEAD/2305/A%20-%20Quiet-Hour%20Alarm/solution.cpp) |
 | 2305B | [Stable Wall](https://codeforces.com/contest/2305/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/Yash-Raj-Ravi/codeforces-submissions/blob/HEAD/2305/B%20-%20Stable%20Wall/solution.cpp) |
 | 2305C | [Who Clapped?](https://codeforces.com/contest/2305/problem/C) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/Yash-Raj-Ravi/codeforces-submissions/blob/HEAD/2305/C%20-%20Who%20Clapped%3F/solution.cpp) |
